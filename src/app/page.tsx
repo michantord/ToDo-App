@@ -6,8 +6,8 @@ export default async function HomePage() {
 
   return (
     <main className="container">
-      <h1>Lista de Tareas (Vista Pública)</h1>
-      <p>Bienvenido. Aquí puedes ver las tareas actuales.</p>
+      <h1>Tareas de Michu</h1>
+      <p>Bienvenido. Aquí puedes ver mis tareas actuales.</p>
       
       <ul className="task-list">
         {tasks.length === 0 && <li>No hay tareas.</li>}
